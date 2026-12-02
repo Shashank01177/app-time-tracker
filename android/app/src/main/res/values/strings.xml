@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AppTimer</string>
+    <string name="title_activity_main">AppTimer</string>
+    <string name="package_name">com.shashank.apptimer</string>
+    <string name="custom_url_scheme">com.shashank.apptimer</string>
+</resources>

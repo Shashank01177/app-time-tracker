@@ -2,7 +2,16 @@
 
 Track the **total cumulative time** you spend on any app or task — across all devices, forever. No sign-in required.
 
-🌐 **[Live Demo →](https://YOUR_GITHUB_USERNAME.github.io/app-time-tracker)**
+- 🌐 **[Open Web App →](https://Shashank01177.github.io/app-time-tracker)**
+- 📱 **[Download Android APK (AppTimer.apk) →](https://github.com/Shashank01177/app-time-tracker/releases/latest/download/AppTimer.apk)** ([All Releases](https://github.com/Shashank01177/app-time-tracker/releases))
+
+---
+
+## Install on Android
+
+1. Tap **[Download Android APK (AppTimer.apk)](https://github.com/Shashank01177/app-time-tracker/releases/latest/download/AppTimer.apk)** on your phone.
+2. Open the downloaded `AppTimer.apk` file (if prompted, allow **Install from unknown sources** for your browser/file manager).
+3. Tap **Install** and launch **AppTimer**.
 
 ---
 
@@ -13,14 +22,15 @@ Track the **total cumulative time** you spend on any app or task — across all 
 - 📋 **Session history** — every session logged with start/end times
 - 💾 **Local storage** — all data stays on your device, no server needed
 - 📤 **Export / Import** — backup your data as JSON, restore on any device
-- 📱 **Mobile + desktop** — responsive design, works in any browser
+- 📱 **Mobile + desktop** — native Android APK + responsive web app
 
 ## Tech Stack
 
 - **React 19 + TypeScript**
 - **Vite 8**
+- **Capacitor Android** (for native `.apk` packaging)
 - **LocalStorage** (zero backend)
-- **GitHub Pages** for hosting
+- **GitHub Pages & Releases** for hosting
 
 ---
 
@@ -33,22 +43,25 @@ npm run dev        # start dev server at http://localhost:5173
 npm run build      # production build
 ```
 
-## Deploy to GitHub Pages
+## Build Android APK Locally
 
-1. Create a GitHub repo named `app-time-tracker`
-2. Update `homepage` in `package.json` with your GitHub username
-3. Push to GitHub:
-   ```bash
-   git remote add origin https://github.com/YOUR_USERNAME/app-time-tracker.git
-   git push -u origin main
-   ```
-4. Deploy:
-   ```bash
-   npm run deploy
-   ```
-5. In your repo Settings → Pages → set source to `gh-pages` branch
+Requires **JDK 21** and **Android SDK** (`ANDROID_HOME`):
 
-Your app will be live at `https://YOUR_USERNAME.github.io/app-time-tracker`
+```bash
+npm run build
+npx cap sync android
+cd android
+./gradlew assembleDebug
+# Output: android/app/build/outputs/apk/debug/app-debug.apk
+```
+
+## Deploy Web App to GitHub Pages
+
+```bash
+npm run deploy
+```
+
+Your web app is live at `https://Shashank01177.github.io/app-time-tracker`
 
 ---
 

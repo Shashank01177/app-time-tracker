@@ -2,9 +2,8 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
-// base is set to '/app-time-tracker/' for GitHub Pages deployment.
-// If you rename the repo, update this value to match.
+// base is set to './' so assets load properly in both GitHub Pages and Capacitor Android APK.
 export default defineConfig({
-  base: '/app-time-tracker/',
+  base: './',
   plugins: [react()],
 })
